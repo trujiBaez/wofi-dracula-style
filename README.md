@@ -23,3 +23,4 @@ Configuración personalizada de Wofi inspirada en el tema Dracula.
 
 MIT
 
+# wofi-dracula-style
